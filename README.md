@@ -12,10 +12,10 @@
 
 ## 📊 Progress
 
-**Problems solved: 121/ 300** 
-**MAX streak: 74 days**
-**Days completed: 74 / 185**  
-**Current streak: 74 days**
+**Problems solved: 122/ 300** 
+**MAX streak: 79 days**
+**Days completed: 79 / 185**  
+**Current streak: 79 days**
 
 | Week | Topic | Target | Solved |
 |------|-------|--------|--------|
