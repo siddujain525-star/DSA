@@ -1,0 +1,22 @@
+import java.util.Arrays;
+
+class Solution {
+    public int findContentChildren(int[] g, int[] s) {
+        int n = g.length;
+        int m = s.length;
+        int l = 0; // pointer for cookie sizes (s)
+        int r = 0; // pointer for children's greed (g)
+
+        Arrays.sort(g);
+        Arrays.sort(s);
+
+        while (l < m && r < n) {
+            if (g[r] <= s[l]) {
+                r++;
+            }
+            l++;
+        }
+
+        return r;
+    }
+}
